@@ -1,0 +1,6 @@
+*.o
+fredvice
+reno_probe
+vice-state/
+world/
+.fredStats
